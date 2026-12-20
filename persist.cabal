@@ -67,7 +67,7 @@ test-suite test-persist
   default-language: Haskell2010
   type: exitcode-stdio-1.0
   build-depends:
-    QuickCheck >=2.16.0 && <2.17,
+    QuickCheck >=2.16.0 && <2.20,
     base,
     bytestring,
     persist,
